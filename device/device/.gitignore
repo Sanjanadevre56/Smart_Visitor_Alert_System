@@ -1,0 +1,5 @@
+.env
+device_secrets.json
+*.sqlite3
+__pycache__/
+.venv/
